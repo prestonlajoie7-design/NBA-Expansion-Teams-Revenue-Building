@@ -20,13 +20,15 @@ The NBA board of governors has approved a Las Vegas expansion team; a Seattle vo
 
 | Market | Model 1 (all 30 teams) | Model without the Warriors |
 |---|---|---|
-| Las Vegas | 395 | 410 |
-| Seattle | 548 | 450 |
+| Las Vegas | 395 (183 to 608) | 410 (275 to 546) |
+| Seattle | 548 (330 to 767) | 450 (306 to 593) |
+
+Figures are predicted revenue in $ millions, with the 95% prediction range in parentheses.
 
 - Las Vegas is predicted in about the same range under both models. For reference, Oklahoma City is 392, Milwaukee 385 and Toronto 423 in the data.
 - Seattle's estimate is about $100M higher in Model 1. Seattle's median household income is high (about $115K), and Model 1's income coefficient leaned on the Warriors.
 - Las Vegas figures assume 2 other major-league teams in the market (Raiders, Golden Knights). With 3 (if the Athletics' planned move is counted) they are 399 and 417.
-- These are point estimates with a **wide margin of error**. The 95% prediction ranges in the notebook overlap heavily, so the two cities cannot be reliably ranked from this model.
+- The prediction ranges are wide and overlap heavily, so the two cities cannot be reliably ranked from this model.
 
 ## Data
 
@@ -61,7 +63,6 @@ One row per team, 2026 season. The full working dataset, including notes and sou
 
 - `REVENUEPLANNING.ipynb`: Colab notebook with the full analysis
 - `nba_expansion_data.csv`: the dataset (also available as the [Google Sheet](https://docs.google.com/spreadsheets/d/1NXiY5Rl9CrJcgOypHbE9A_uGNytEABSXlkFOQcW-ROY/edit?usp=sharing))
-- `Writeup.pdf`: written summary of the results (optional)
 
 ## Next steps
 
